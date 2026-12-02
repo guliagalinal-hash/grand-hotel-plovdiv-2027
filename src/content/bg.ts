@@ -13,8 +13,8 @@ const includesCommon = [
 export const bg: Dict = {
   htmlLang: 'bg',
   meta: {
-    title: 'Нова година 2027 в Пловдив — Grand Hotel Plovdiv 5★ · 1001 Stories',
-    desc: 'Нова година 2027 в Grand Hotel Plovdiv 5★: нощувка със закуска и СПА от 71,65 € на човек за 1 нощувка и новогодишен пакет с гала вечеря от 280,90 €. 29.12.2026 — 02.01.2027.',
+    title: 'Нова година 2027 в Пловдив — Grand Hotel Plovdiv 4★ · 1001 Stories',
+    desc: 'Нова година 2027 в Grand Hotel Plovdiv 4★: нощувка със закуска и СПА от 71,65 € на човек за 1 нощувка и новогодишен пакет с гала вечеря от 280,90 €. 29.12.2026 — 02.01.2027.',
     ogLocale: 'bg_BG',
   },
   skip: 'Към съдържанието',
@@ -23,7 +23,7 @@ export const bg: Dict = {
 
   hero: {
     eyebrow: 'Нова година 2027 в Пловдив',
-    title: 'Празник, пътешествие и почивка в Grand Hotel Plovdiv 5★',
+    title: 'Празник, пътешествие и почивка в Grand Hotel Plovdiv 4★',
     theme: '1001 Stories — Magic of the Orient',
     dates: '29 декември 2026 — 2 януари 2027',
     a: { pre: 'Нощувка със закуска и SPA — ', price: 'от 71,65 €', post: ' на човек за 1 нощувка.', sub: 'Без новогодишна гала вечеря.' },
