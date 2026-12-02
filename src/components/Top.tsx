@@ -43,7 +43,7 @@ export function Hero() {
       <div className="wrap hero__in">
         <p className="eyebrow">{h.eyebrow}</p>
         <h1>{lang === 'bg' ? 'Нова година 2027 в Пловдив' : 'Новый год 2027 в Пловдиве'}</h1>
-        <p className="hero__hotel">Grand Hotel Plovdiv 5★</p>
+        <p className="hero__hotel">Grand Hotel Plovdiv 4★</p>
         <p className="hero__theme">{h.theme}</p>
         <p className="hero__dates">{h.dates}</p>
         <p className="hero__description">{lang === 'bg' ? 'Празнична почивка с новогодишна програма и гала вечеря или без тях.' : 'Праздничный отдых с новогодней программой и гала-ужином или без них.'}</p>
